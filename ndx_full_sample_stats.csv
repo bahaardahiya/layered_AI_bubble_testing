@@ -1,0 +1,2 @@
+"series","n_obs","minw","min_duration_months","gsadf","cv_90","cv_95","cv_99","reject_90","reject_95","reject_99"
+"NDX",181,26,5,1.24003384885357,2.76421907254645,3.18052429010282,4.11954431519458,FALSE,FALSE,FALSE
